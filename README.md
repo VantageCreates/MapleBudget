@@ -4,6 +4,19 @@ A simple, private budgeting app for iPhone, made for **newcomers to Canada**.
 
 Track your income and spending in CAD, plan the one-time costs of settling in, save toward goals, and see amounts in your home currency, all on your device. No account, no bank login, no internet needed.
 
+## 🌐 Use it now (free, any phone)
+
+**👉 [vantagecreates.github.io/MapleBudget](https://vantagecreates.github.io/MapleBudget/)**
+
+Open the link on your phone, then add it to your home screen so it opens like an app:
+
+- **iPhone (Safari):** tap **Share** → **Add to Home Screen**
+- **Android (Chrome):** tap **⋮** → **Add to Home screen** / **Install app**
+
+It works offline after the first visit. Your data is saved only in your phone's browser. Use **Settings → Export backup** now and then, because clearing your browser data erases it.
+
+The web version lives in [`docs/`](docs/) (plain HTML, CSS and JavaScript, no build step). The native iPhone version is the Xcode project below.
+
 ## Features
 
 - **Overview**: income, spending and what's left this month, a spending chart, budget usage, and progress on settling in and on your goals.
