@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Maple Budget</title>
+  <meta name="description" content="A free, private budgeting app for newcomers to Canada. Your data stays on your device.">
+  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Maple Budget">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <h1 id="title">Overview</h1>
+      <div id="actions" class="actions"></div>
+    </header>
+
+    <main id="view" tabindex="-1"></main>
+  </div>
+
+  <nav class="tabbar" aria-label="Sections">
+    <button data-tab="overview"><span class="ti">📊</span><span>Overview</span></button>
+    <button data-tab="activity"><span class="ti">🧾</span><span>Activity</span></button>
+    <button data-tab="budget"><span class="ti">📋</span><span>Budget</span></button>
+    <button data-tab="settle"><span class="ti">✅</span><span>Settle In</span></button>
+    <button data-tab="goals"><span class="ti">🎯</span><span>Goals</span></button>
+  </nav>
+
+  <div id="sheet" class="backdrop" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" id="sheetContent"></div>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <noscript><p class="noscript">Maple Budget needs JavaScript turned on.</p></noscript>
+  <script src="app.js"></script>
+</body>
+</html>
